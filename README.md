@@ -17,6 +17,8 @@ Compare two seasonal forecasting baselines on the same unseen 2025 period. Recom
 
 **Data availability:** The fixed input is included in this repository; no additional dataset is required.
 
+**How to download:** Open the included fixed file and click GitHub's **Download raw file** button (or choose **Raw**, then save the CSV). No external download is required.
+
 | File | Access |
 |---|---|
 | `j5dd_2017_2025.csv` | [Included dataset](data/raw/j5dd_2017_2025.csv) · [ONS original CSV](https://www.ons.gov.uk/generator?format=csv&uri=%2Fbusinessindustryandtrade%2Fretailindustry%2Ftimeseries%2Fj5dd%2Fdrsi) |

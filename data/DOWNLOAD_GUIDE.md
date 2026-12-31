@@ -4,7 +4,7 @@
 
 | Local filename | Official source |
 |---|---|
-| `j5dd_2017_2025.csv` | [Open/download](https://www.ons.gov.uk/generator?format=csv&uri=%2Fbusinessindustryandtrade%2Fretailindustry%2Ftimeseries%2Fj5dd%2Fdrsi) |
+| `j5dd_2017_2025.csv` | [Save file / open](https://www.ons.gov.uk/generator?format=csv&uri=%2Fbusinessindustryandtrade%2Fretailindustry%2Ftimeseries%2Fj5dd%2Fdrsi) |
 
 **Publisher page:** [Source and documentation](https://www.ons.gov.uk/businessindustryandtrade/retailindustry/timeseries/j5dd/drsi)
 
@@ -27,3 +27,7 @@ The fixed source extract is already included: [j5dd_2017_2025.csv](raw/j5dd_2017
 The fixed file is included in the repository; use it to preserve comparable results.
 
 Open the file to confirm it contains the expected fields and scope rather than an error page. Record source/version, retrieval date, relevant field mapping and limitations in the analysis or accompanying documentation. Preserve original inputs; do not commit sensitive or restricted files. Use any suitable tool.
+
+## Download the included dataset
+
+Open [j5dd_2017_2025.csv](raw/j5dd_2017_2025.csv) and choose GitHub's **Download raw file** button. If the raw text opens, right-click and save it as the exact CSV filename. Use the fixed extract, not revised live data, for comparable submissions.

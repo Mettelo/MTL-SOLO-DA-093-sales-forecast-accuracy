@@ -4,7 +4,7 @@
 
 | Local filename | Official source |
 |---|---|
-| `j5dd_2017_2025.csv` | [Open/download](https://www.ons.gov.uk/generator?format=csv&uri=%2Fbusinessindustryandtrade%2Fretailindustry%2Ftimeseries%2Fj5dd%2Fdrsi) |
+| `j5dd_2017_2025.csv` | [Save file / open](https://www.ons.gov.uk/generator?format=csv&uri=%2Fbusinessindustryandtrade%2Fretailindustry%2Ftimeseries%2Fj5dd%2Fdrsi) |
 
 **Publisher page:** [Source and documentation](https://www.ons.gov.uk/businessindustryandtrade/retailindustry/timeseries/j5dd/drsi)
 
@@ -22,3 +22,6 @@ No download required: data/raw/j5dd_2017_2025.csv is supplied. Alternative: open
 
 
 **Analytical grain:** one calendar month. Use only data in the scoped cohort; do not substitute unrelated datasets.
+
+
+For browser previews or API responses, follow the [download and save-to-file instructions](DOWNLOAD_GUIDE.md).

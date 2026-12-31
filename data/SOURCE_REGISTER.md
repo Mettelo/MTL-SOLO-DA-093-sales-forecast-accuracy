@@ -4,7 +4,7 @@
 
 | Local filename | Official source |
 |---|---|
-| `j5dd_2017_2025.csv` | [Open/download](https://www.ons.gov.uk/generator?format=csv&uri=%2Fbusinessindustryandtrade%2Fretailindustry%2Ftimeseries%2Fj5dd%2Fdrsi) |
+| `j5dd_2017_2025.csv` | [Save file / open](https://www.ons.gov.uk/generator?format=csv&uri=%2Fbusinessindustryandtrade%2Fretailindustry%2Ftimeseries%2Fj5dd%2Fdrsi) |
 
 **Publisher page:** [Source and documentation](https://www.ons.gov.uk/businessindustryandtrade/retailindustry/timeseries/j5dd/drsi)
 
@@ -22,3 +22,6 @@ No download required: data/raw/j5dd_2017_2025.csv is supplied. Alternative: open
 
 
 Publisher source page checked 31 December 2026. Direct URLs are published links or documented API queries; fixed data extracted and placed here. No representation of full binary verification is made. Fallback is for the same source/cohort, not interchangeable data.
+
+
+For browser previews or API responses, follow the [download and save-to-file instructions](DOWNLOAD_GUIDE.md).
