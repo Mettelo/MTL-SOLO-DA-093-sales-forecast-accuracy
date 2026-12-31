@@ -1,0 +1,2 @@
+filename,source_url,retrieved_date,source_version,bytes,row_count,sha256,licence,transformation,notes
+j5dd_2017_2025.csv,https://www.ons.gov.uk/businessindustryandtrade/retailindustry/timeseries/j5dd/drsi,2026-12-31,2026-12-18,,108,,OGL v3.0,Selected published monthly rows 2017-01 to 2025-12 and converted month labels to ISO,Fixed extract from official HTML table; not original CSV
