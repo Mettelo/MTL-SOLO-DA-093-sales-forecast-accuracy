@@ -1,3 +1,3 @@
-# Outputs
+# Decision product and recommendation (optional folder)
 
-Follow [exact output contract](../project/DELIVERABLES.md). Required: summary.csv (`month,actual,seasonal_naive,three_year_seasonal_mean,error_naive,error_mean,absolute_error_naive,absolute_error_mean`), `outputs/forecast_scorecard.csv`, `outputs/error_priority.csv`, data_quality.csv, quality_log.csv, report.pdf or report.md. Three charts: Monthly retail index 2017–2025 (mark cutoff Dec 2024); Actual 2025 vs forecast A/B (index points); Monthly absolute errors for both methods. Supporting CSVs have exact schemas and coverage; no empty placeholder result tables except genuinely zero exceptions.
+Place your stakeholder-facing dashboard/report/presentation and recommendation here, or link to their accessible location. Provide reviewable evidence and exports as necessary. Follow [deliverables](../project/DELIVERABLES.md); the optional template files illustrate possible evidence tables, not mandatory separate exports.

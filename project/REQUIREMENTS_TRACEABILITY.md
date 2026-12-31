@@ -1,14 +1,10 @@
-# Requirements traceability
+# Requirements and evidence
 
-| Requirement | Business question | Primary evidence |
-|---|---|---|
-| R1 | Which baseline has lower 2025 MAE and what is the gap? | D2 clean data + D3 summary and chart 1 |
-| R2 | Which method has lower MAPE and absolute bias; does bias imply systematic over/under-forecast? | D3 summary and chart 2 + relevant additional output |
-| R3 | Which three months have greatest chosen-method absolute error? | D3 summary + relevant additional output and chart 3 |
-| R4 | What seasonal pattern can planners observe in historical monthly volume? | D3 summary plus data_quality and D4 tests |
-| R5 | Which baseline and review alert should the planning team use, and why? | D5 recommendation + D3 priority evidence |
-| R6 | Actual data and provenance | D1 source manifest, T1–T2 |
-| R7 | Repeatability | D2 method log, D4 T1–T5 |
-| R8 | Assigned Mettelo delivery repository | D6 exact SHA/tag, file links and contributions |
+| Analytical requirement | Where reviewers should find the evidence |
+|---|---|
+| Assess seasonal and year-to-year volume patterns in the 2017–2024 history. | Working analysis and decision product (D1/D2) |
+| Produce twelve monthly predictions for each baseline at a December 2024 forecast origin: previous year's same month, and mean of the same month in 2022–2024. | Working analysis and decision product (D1/D2) |
+| Compare actuals with predictions using MAE, MAPE and mean signed error (forecast minus actual). Identify systematic over-/under-forecasting and the three largest absolute-error months for the selected method. | Working analysis and decision product (D1/D2) |
+| Recommend one baseline using holdout MAE as the primary measure, explain any trade-off, and propose a practical forecast-monitoring trigger. | Decision product and recommendation (D2/D3) |
 
-Every required supporting table is listed in [deliverables](DELIVERABLES.md); every test has explicit pass conditions in [acceptance criteria](ACCEPTANCE_CRITERIA.md).
+The actual location is up to the participant; link each deliverable from the repository README.

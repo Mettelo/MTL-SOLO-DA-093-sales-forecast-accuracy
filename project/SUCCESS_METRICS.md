@@ -1,8 +1,5 @@
-# Success metrics
+# Successful project outcome
 
-- 5/5 questions have numerical and evidence-linked answers; if data prevents an answer, report the blocker explicitly.
-- 100% approved source files recorded, opened and mapped. Scope reconciles with documented exceptions.
-- D1–D6 delivered; exact summary/supporting table schemas and three specified charts.
-- Five validation tests executed plus at least five independent source checks; no material unresolved errors.
-- Business decision: Select the method with lower 2025 MAE (tie within 0.01 index points: lower absolute bias, then seasonal naive). Identify three largest absolute-error months for the selected model. Propose a monthly review alert using a transparent threshold from the selected model's retrospective error (e.g., its 2025 MAE), explicitly not a validated future threshold.
-- Assigned Mettelo delivery repository, exact tag and commit SHA verified. No promised real-world improvements or fabricated KPI target.
+Compare two seasonal forecasting baselines on the same unseen 2025 period. Recommend the more defensible baseline and identify the months where forecast error requires further planning investigation.
+
+Success means the three specified business deliverables are present and the [acceptance criteria](ACCEPTANCE_CRITERIA.md) are demonstrably met. The work should support a stakeholder decision backed by actual source evidence. No fictitious real-world impact, promised business improvement or arbitrary accuracy target is required.

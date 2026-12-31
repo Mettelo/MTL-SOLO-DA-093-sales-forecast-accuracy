@@ -1,18 +1,13 @@
-# Local build guide
+# Working approach
 
-## Choose your workflow
+You may use any suitable analytical or reporting tools, including Excel, Power BI, Tableau, SQL, Python, R, Google Sheets, or a combination. A dashboard is not mandatory if an analytical report communicates the required evidence clearly. No specific language, software licence, dashboard layout or file format is prescribed. The submitted analytical work must be editable or reproducible with the chosen tools; a screenshot alone is not sufficient.
 
-- Excel: Data > Get Data > From Text/CSV, JSON or Workbook. For semicolon CSV set delimiter; for JSON expand list/record in Power Query. Save original data separately and add calculated columns/pivots on new sheets. LibreOffice works for CSV; use Python to flatten JSON if needed.
-- Python: install Python 3, then optionally `python -m pip install pandas openpyxl matplotlib`. Place your notebook/script in analysis/ and use relative paths. Export CSV with headers and without row index. No cloud credential needed.
-- SQL: import a clean CSV into a local engine (DuckDB/SQLite); retain import steps, SQL file and exported results.
+The [project brief](PROJECT_BRIEF.md) specifies the problem; the [data guide](../data/DOWNLOAD_GUIDE.md) identifies source files and access routes. Prepare the data at the scope and grain in the brief, document decisions and validate the critical measures against the source. Choose how to implement the analysis and communicate the results.
 
-## Exact project workflow
-1. Sort YYYY-MM; add year/month number to Excel. Create forecast A by XLOOKUP 2024 equivalent month or exact year/month lookup, B by averaging the three 2022–24 same-month values. Lock formula references to training data.
-2. Create error columns =forecast-actual and ABS(error); APE=ABS(error/actual)*100. For each forecast use AVERAGE on its 12 absolute, percentage and signed errors.
-3. Plot actual 2025 and both forecasts; do not fit or adjust on 2025; January–December error rank from chosen method.
+## Project-specific requirements
+1. Assess seasonal and year-to-year volume patterns in the 2017–2024 history.
+2. Produce twelve monthly predictions for each baseline at a December 2024 forecast origin: previous year's same month, and mean of the same month in 2022–2024.
+3. Compare actuals with predictions using MAE, MAPE and mean signed error (forecast minus actual). Identify systematic over-/under-forecasting and the three largest absolute-error months for the selected method.
+4. Recommend one baseline using holdout MAE as the primary measure, explain any trade-off, and propose a practical forecast-monitoring trigger.
 
-**Scope**: ONS Great Britain retail volume index J5DD, non-seasonally adjusted, all retailers including fuel, Jan 2017–Dec 2025; historical index, not company sales. Fixed origin Dec 2024.
-
-**Illustrative calculation:** Actual 100 and forecast 104 gives signed error +4, absolute error 4, APE 4%; positive bias means overforecast.
-
-**Output contract:** [analysis specification](ANALYSIS_SPECIFICATION.md) and [deliverables](DELIVERABLES.md). Export exact required CSVs, not just screenshots. Record excluded rows, preserve source and rerun workflow.
+Use the [deliverable requirements](DELIVERABLES.md) and [acceptance criteria](ACCEPTANCE_CRITERIA.md) to verify your work before submission. The repository folders and templates are optional organisational aids.
