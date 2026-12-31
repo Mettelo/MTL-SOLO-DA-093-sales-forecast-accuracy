@@ -1,6 +1,6 @@
 test_id,check,expected,actual,status,evidence,action
-T1,"108 distinct contiguous months; 12 test rows.","Pass","","NOT_RUN","",""
-T2,"Every forecast uses only values observed through Dec 2024; no test leakage.","Pass","","NOT_RUN","",""
-T3,"All actual values positive; MAPE denominator actual.","Pass","","NOT_RUN","",""
-T4,"Recalculate at least five errors; metric summary agrees with detail.","Pass","","NOT_RUN","",""
-T5,"Plot actual vs forecasts and document retrospective revised-data limitation.","Pass","","NOT_RUN","",""
+T1,"108 unique consecutive months, Jan 2017–Dec 2025; all positive; 96 training/context months and 12 holdout rows.","108 unique consecutive months, Jan 2017–Dec 2025; all positive; 96 training/context months and 12 holdout rows.","","NOT_RUN","",""
+T2,"Each 2025 baseline uses same-month 2024 or mean 2022–2024; trace exact inputs for five holdout months, never 2025.","Each 2025 baseline uses same-month 2024 or mean 2022–2024; trace exact inputs for five holdout months, never 2025.","","NOT_RUN","",""
+T3,"Signed error forecast−actual; MAE mean absolute error, MAPE mean abs(error/actual)×100, bias mean signed error; recompute scorecard to 0.01 index points/pp.","Signed error forecast−actual; MAE mean absolute error, MAPE mean abs(error/actual)×100, bias mean signed error; recompute scorecard to 0.01 index points/pp.","","NOT_RUN","",""
+T4,"2 scorecard rows, 12 test records per method, selected by documented rule; compare all 12 actual/forecast values.","2 scorecard rows, 12 test records per method, selected by documented rule; compare all 12 actual/forecast values.","","NOT_RUN","",""
+T5,"Top 3 error months exactly match order, report labels index not revenue; fixed retrospective/revised-data limitation recorded.","Top 3 error months exactly match order, report labels index not revenue; fixed retrospective/revised-data limitation recorded.","","NOT_RUN","",""

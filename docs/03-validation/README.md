@@ -1,13 +1,3 @@
 # Validation
 
-Complete test_results.csv and add five manual source spot checks with source row, calculation, expected and actual. Record all issues in outputs/quality_log.csv.
-
-T1 — 108 distinct contiguous months; 12 test rows.
-
-T2 — Every forecast uses only values observed through Dec 2024; no test leakage.
-
-T3 — All actual values positive; MAPE denominator actual.
-
-T4 — Recalculate at least five errors; metric summary agrees with detail.
-
-T5 — Plot actual vs forecasts and document retrospective revised-data limitation.
+Run T1–T5 using [acceptance criteria](../../project/ACCEPTANCE_CRITERIA.md); record expected and actual, evidence, pass/fail/blocked and disposition. Add at least five checks to source_spot_checks.csv. Keep data_quality.csv and quality_log.csv in outputs. No material issue may be silently accepted.
